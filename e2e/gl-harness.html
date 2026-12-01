@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GL 确定性测试台</title>
+    <style>
+      body {
+        font-family: monospace;
+        padding: 16px;
+      }
+      canvas {
+        width: 256px;
+        height: 256px;
+        border: 1px solid #888;
+      }
+      pre {
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>GL 确定性测试台</h2>
+    <canvas id="c"></canvas>
+    <pre id="out">running…</pre>
+    <script type="module" src="./gl-harness.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "builtin-kaishu-永",
+    "char": "永",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-永.png"
+  },
+  {
+    "id": "builtin-kaishu-一",
+    "char": "一",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-一.png"
+  },
+  {
+    "id": "builtin-kaishu-二",
+    "char": "二",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-二.png"
+  },
+  {
+    "id": "builtin-kaishu-三",
+    "char": "三",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-三.png"
+  },
+  {
+    "id": "builtin-kaishu-十",
+    "char": "十",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-十.png"
+  },
+  {
+    "id": "builtin-kaishu-人",
+    "char": "人",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-人.png"
+  },
+  {
+    "id": "builtin-kaishu-大",
+    "char": "大",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-大.png"
+  },
+  {
+    "id": "builtin-kaishu-小",
+    "char": "小",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-小.png"
+  },
+  {
+    "id": "builtin-kaishu-中",
+    "char": "中",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-中.png"
+  },
+  {
+    "id": "builtin-kaishu-口",
+    "char": "口",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-口.png"
+  },
+  {
+    "id": "builtin-kaishu-日",
+    "char": "日",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-日.png"
+  },
+  {
+    "id": "builtin-kaishu-月",
+    "char": "月",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-月.png"
+  },
+  {
+    "id": "builtin-kaishu-水",
+    "char": "水",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-水.png"
+  },
+  {
+    "id": "builtin-kaishu-火",
+    "char": "火",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-火.png"
+  },
+  {
+    "id": "builtin-kaishu-山",
+    "char": "山",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-山.png"
+  },
+  {
+    "id": "builtin-kaishu-石",
+    "char": "石",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-石.png"
+  },
+  {
+    "id": "builtin-kaishu-田",
+    "char": "田",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-田.png"
+  },
+  {
+    "id": "builtin-kaishu-木",
+    "char": "木",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-木.png"
+  },
+  {
+    "id": "builtin-kaishu-天",
+    "char": "天",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-天.png"
+  },
+  {
+    "id": "builtin-kaishu-土",
+    "char": "土",
+    "script": "kaishu",
+    "png": "./png/builtin-kaishu-土.png"
+  },
+  {
+    "id": "builtin-xingshu-之",
+    "char": "之",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-之.png"
+  },
+  {
+    "id": "builtin-xingshu-乎",
+    "char": "乎",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-乎.png"
+  },
+  {
+    "id": "builtin-xingshu-者",
+    "char": "者",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-者.png"
+  },
+  {
+    "id": "builtin-xingshu-也",
+    "char": "也",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-也.png"
+  },
+  {
+    "id": "builtin-xingshu-而",
+    "char": "而",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-而.png"
+  },
+  {
+    "id": "builtin-xingshu-其",
+    "char": "其",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-其.png"
+  },
+  {
+    "id": "builtin-xingshu-若",
+    "char": "若",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-若.png"
+  },
+  {
+    "id": "builtin-xingshu-所",
+    "char": "所",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-所.png"
+  },
+  {
+    "id": "builtin-xingshu-然",
+    "char": "然",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-然.png"
+  },
+  {
+    "id": "builtin-xingshu-则",
+    "char": "则",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-则.png"
+  },
+  {
+    "id": "builtin-xingshu-为",
+    "char": "为",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-为.png"
+  },
+  {
+    "id": "builtin-xingshu-书",
+    "char": "书",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-书.png"
+  },
+  {
+    "id": "builtin-xingshu-春",
+    "char": "春",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-春.png"
+  },
+  {
+    "id": "builtin-xingshu-风",
+    "char": "风",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-风.png"
+  },
+  {
+    "id": "builtin-xingshu-花",
+    "char": "花",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-花.png"
+  },
+  {
+    "id": "builtin-xingshu-雪",
+    "char": "雪",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-雪.png"
+  },
+  {
+    "id": "builtin-xingshu-酒",
+    "char": "酒",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-酒.png"
+  },
+  {
+    "id": "builtin-xingshu-诗",
+    "char": "诗",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-诗.png"
+  },
+  {
+    "id": "builtin-xingshu-意",
+    "char": "意",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-意.png"
+  },
+  {
+    "id": "builtin-xingshu-心",
+    "char": "心",
+    "script": "xingshu",
+    "png": "./png/builtin-xingshu-心.png"
+  }
+]
